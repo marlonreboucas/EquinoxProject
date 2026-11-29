@@ -5,6 +5,36 @@
 <div>
     <img src="~/images/banner1.svg" alt="ASP.NET" class="img-responsive" />
     <p>Estudado e alterado com o Claude Code.</p>
+
+    <div class="row">
+        <div class="col-md-4 mb-3">
+            <div class="card h-100">
+                <div class="card-body">
+                    <h5 class="card-title">Clientes</h5>
+                    <p class="card-text">Cadastro de clientes com CQRS, validação e histórico de eventos.</p>
+                    <a class="btn btn-primary" asp-controller="Customer" asp-action="Index">Ver clientes</a>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4 mb-3">
+            <div class="card h-100">
+                <div class="card-body">
+                    <h5 class="card-title">API</h5>
+                    <p class="card-text">API REST que expõe as mesmas operações, documentada com Swagger.</p>
+                    <a class="btn btn-primary" href="https://localhost:5001/swagger" target="_blank">Ver documentação</a>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4 mb-3">
+            <div class="card h-100">
+                <div class="card-body">
+                    <h5 class="card-title">Identity</h5>
+                    <p class="card-text">Autenticação e controle de acesso com ASP.NET Identity.</p>
+                    <a class="btn btn-primary" asp-area="Identity" asp-page="/Account/Login">Entrar</a>
+                </div>
+            </div>
+        </div>
+    </div>
     <br /><br />
 </div>
 
